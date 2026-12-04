@@ -71,7 +71,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Raymond James Financial | [Enterprise Data Office Summer Associate Intern](<https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980>) | Pittsburgh, PA | Data |
 | 3 | Raymond James Financial | [Technology Summer Associate Intern](<https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984>) | Pittsburgh, PA | IT |
 | 3 | Genentech | [Summer Intern - AI for Drug Discovery](<https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1>) | NYC | IT |
-| 3 | Tokio Marine North America Services | [Information Technology Intern](<https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209>) | Bala Cynwyd, PA | IT |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
 | 3 | Sanofi | [Manufacturing Science and Technology Intern](<https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1>) | Swiftwater, PA | IT |
 | 3 | Gusto | [Software Engineer Intern](<https://job-boards.greenhouse.io/gusto/jobs/8415853>) | SF; NYC | IT |
@@ -89,7 +88,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Deeplocal | [Creative Technology Intern](<https://job-boards.greenhouse.io/deeplocal/jobs/8360330>) | Pittsburgh, PA | IT |
 | 3 | Notion | [Software Engineer Intern - iOS](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true>) | NYC | IT |
 | 3 | Notion | [Software Engineer Intern - Frontend](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true>) | NYC | IT |
-| 3 | ParetoHealth | [Analytics Intern](<https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725326006>) | Philadelphia, PA | Data |
 | 3 | Genius AI | [Engineering Intern](<https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application?embed=true>) | NYC | IT |
 | 3 | Highmark Health | [Enterprise Data Governance Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807>) | Pittsburgh, PA | Data |
 | 3 | Intercontinental Exchange | [Software Engineer Intern](<https://ice.jibeapply.com/jobs/14105?icims=1>) | NYC | IT |
@@ -106,8 +104,8 @@ Use scan-status.md for the last check time and source health.
 | 3 | Courier Health | [Software Engineer Intern](<https://job-boards.greenhouse.io/courierhealth/jobs/5258913007>) | NYC | IT |
 | 3 | Vanguard | [College to Corporate IT Intern - Application Development](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757>) | Malvern, PA | IT |
 | 3 | Vanguard | [College to Corporate Investment Systems Intern](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782>) | Malvern, PA | IT |
-| 3 | Genesis Molecular AI | [Software Engineer Intern](<https://jobs.ashbyhq.com/genesis-molecular-ai/44e3cbdc-949c-426e-a80a-b41c73ad6a99/application?embed=true>) | San Mateo, CA; NYC | IT |
 | 3 | Two Sigma | [Hardware Engineering Intern](<https://twosigma.avature.net/careers/JobDetail/14289>) | NYC | IT |
+| 3 | Lazard | [AI Engineer Intern](<https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606>) | NYC | IT |
 | 3 | Avis Budget Group | [Data Analytics Intern](<https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Data-Analytics-Intern-Summer-2027_R0190389>) | Parsippany-Troy Hills, NJ | Data |
 | 3 | Bedrock Robotics | [Software Engineer Intern - Fleet Platform](<https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4/application?embed=true>) | NYC | IT |
 | 3 | Gecko Robotics | [Full Stack Software Engineer Intern](<https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082/application?embed=true>) | NYC | IT |
