@@ -88,6 +88,7 @@ Use scan-status.md for the last check time and source health.
 | 3 | Deeplocal | [Creative Technology Intern](<https://job-boards.greenhouse.io/deeplocal/jobs/8360330>) | Pittsburgh, PA | IT |
 | 3 | Notion | [Software Engineer Intern - iOS](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true>) | NYC | IT |
 | 3 | Notion | [Software Engineer Intern - Frontend](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true>) | NYC | IT |
+| 3 | Molina Healthcare | [Electronic Data Interchange Intern](<https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156>) | Remote in USA | Data |
 | 3 | Genius AI | [Engineering Intern](<https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application?embed=true>) | NYC | IT |
 | 3 | Highmark Health | [Enterprise Data Governance Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807>) | Pittsburgh, PA | Data |
 | 3 | Intercontinental Exchange | [Software Engineer Intern](<https://ice.jibeapply.com/jobs/14105?icims=1>) | NYC | IT |
