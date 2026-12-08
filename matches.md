@@ -11,6 +11,7 @@ Use scan-status.md for the last check time and source health.
 | 6 | Apple Bank | [IT Data Intern - Analytics, &amp; Automation](<https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--IT-Data--Analytics----Automation_2026-1414>) | NYC | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
 | 6 | Ernst &amp; Young | [Data and Technology Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Miami, FL; Dallas, TX; Chicago, IL; NYC | Data |
+| 5 | iCapital Network | [Data Governance Intern - Engineering and Analytics](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002>) | NYC | Data |
 | 5 | Withum | [Technology Innovation Intern](<https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748>) | Hanover, NJ; NYC | IT |
 | 5 | PricewaterhouseCoopers (PwC) | [State and Local Tax Intern - Salt - Data Engineering](<https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD>) | Houston, TX; Washington, DC; Dallas, TX; Rosemont, IL; Chicago, IL; NYC | Data |
 | 5 | DriveWealth | [AI Consulting Associate Program People Analytics Intern](<https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true>) | Chicago, IL; NYC | Data |
@@ -50,6 +51,8 @@ Use scan-status.md for the last check time and source health.
 | 4 | Tradeweb | [Market Data Product Management Intern](<https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301932>) | NYC | Data |
 | 4 | Ernst &amp; Young | [Data Engineer Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/nuM1c7MBNjknCC8oSMvZMg?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Chicago, IL; NYC | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://boards.greenhouse.io/embed/job_app?token=8175517>) | NYC | Data |
+| 4 | S&amp;P Global | [Machine Learning Engineer Intern](<https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1>) | Cambridge, MA; NYC | Data |
+| 4 | Kensho | [Machine Learning Engineer Intern](<https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714>) | Cambridge, MA; NYC | Data |
 | 4 | Schonfeld | [Data Science Intern](<https://job-boards.greenhouse.io/schonfeld/jobs/8171692>) | NYC | Data |
 | 4 | Schonfeld | [Business Analytics Intern](<https://job-boards.greenhouse.io/schonfeld/jobs/8171703>) | NYC | Data |
 | 4 | Ernst &amp; Young | [Artificial Intelligence Intern - Tax - Tax Technology and Transformation](<https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Dallas, TX; NYC | IT |
@@ -66,11 +69,13 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [Internal Audit Analytics Intern](<https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | MerQube | [Financial Engineering Intern](<https://job-boards.greenhouse.io/merqube/jobs/4734604006>) | NYC | IT |
 | 3 | Microsoft | [Software Engineer Intern - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114913>) | SF; Redmond, WA; NYC | IT |
+| 3 | PNC Financial Services | [Data, Modeling, and Analytics Intern - Modeling](<https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1>) | Tysons, VA; Pittsburgh, PA; East Brunswick, NJ | Data |
+| 3 | Underwriters Laboratories | [Data Science Intern](<https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1>) | Remote in USA | Data |
 | 3 | Podium Automation | [Software Engineer Intern - Summer 2027](<https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true>) | NYC | IT |
 | 3 | Genentech | [Summer Intern - AI for Drug Discovery](<https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1>) | NYC | IT |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
-| 3 | Gusto | [Software Engineer Intern](<https://job-boards.greenhouse.io/gusto/jobs/8415853>) | SF; NYC | IT |
 | 3 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](<https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675>) | NYC | IT |
 | 3 | Atoms | [Software Engineer Intern](<https://job-boards.greenhouse.io/cssmerge/jobs/8963704002>) | Seattle, WA; SF; LA; NYC; Mountain View, CA | IT |
 | 3 | Carpenter Technology | [Business Continuity Data Analyst &amp; Reporting Intern](<https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047>) | Reading, PA | Data |
