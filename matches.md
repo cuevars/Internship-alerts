@@ -21,6 +21,7 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | iCapital Network | [Post-Investments Technology Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002>) | NYC | IT |
 | 4 | Seven Research | [Machine Learning Engineer Intern](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | NYC | Data |
 | 4 | Lazard | [Data Governance Intern](<https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894>) | NYC | Data |
 | 4 | iCapital Network | [Pre-Investments Technology Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002>) | NYC | IT |
@@ -66,6 +67,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [Internal Audit Analytics Intern](<https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](<https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209>) | Remote in USA; Charlotte, NC | Data |
 | 3 | ViaSat | [Software Engineer Intern](<https://careers.viasat.com/jobs/12557?icims=1&lang=en-us>) | California; San Jose, CA; Carlsbad, CA; NYC | IT |
 | 3 | Mercury | [Software Engineer Intern](<https://job-boards.greenhouse.io/mercury/jobs/6284031004>) | SF; NYC | IT |
 | 3 | Absci | [AI Research Intern - Antibody Design](<https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true>) | NYC | IT |
@@ -110,7 +112,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Figma | [Software Engineer Intern](<https://boards.greenhouse.io/figma/jobs/6143238004>) | SF; NYC | IT |
 | 3 | DV Trading | [Software Developer Intern](<https://job-boards.greenhouse.io/dvtrading/jobs/4733138005>) | NYC | IT |
 | 3 | Domino Data Lab | [Software Engineer Intern](<https://app.careerpuck.com/job-board/domino-data-lab/job/7992560?gh_jid=7992560>) | NYC | IT |
-| 3 | Viam | [Software Engineer Intern](<https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004>) | NYC | IT |
 | 3 | Two Sigma | [Software Engineering Intern - Summer 2027](<https://twosigma.avature.net/careers/JobDetail/14016>) | NYC | IT |
 | 3 | Talos | [Software Engineer Intern - RFQ](<https://jobs.ashbyhq.com/Talos-Trading/2c833180-484f-4657-80e3-f822cf1a0285/application?embed=true>) | NYC | IT |
 | 3 | Talos | [Software Engineer Intern - Dealer](<https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977/application?embed=true>) | NYC | IT |
