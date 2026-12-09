@@ -66,6 +66,10 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [Internal Audit Analytics Intern](<https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | ViaSat | [Software Engineer Intern](<https://careers.viasat.com/jobs/12557?icims=1&lang=en-us>) | California; San Jose, CA; Carlsbad, CA; NYC | IT |
+| 3 | Mercury | [Software Engineer Intern](<https://job-boards.greenhouse.io/mercury/jobs/6284031004>) | SF; NYC | IT |
+| 3 | Absci | [AI Research Intern - Antibody Design](<https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true>) | NYC | IT |
+| 3 | GEICO | [TDP Software and AI Intern](<https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024>) | Palo Alto, CA; NYC; Bethesda, MD | IT |
 | 3 | MerQube | [Financial Engineering Intern](<https://job-boards.greenhouse.io/merqube/jobs/4734604006>) | NYC | IT |
 | 3 | Microsoft | [Software Engineer Intern - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114913>) | SF; Redmond, WA; NYC | IT |
 | 3 | PNC Financial Services | [Data, Modeling, and Analytics Intern - Modeling](<https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1>) | Tysons, VA; Pittsburgh, PA; East Brunswick, NJ | Data |
@@ -90,8 +94,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Intercontinental Exchange | [Software Engineer Intern](<https://ice.jibeapply.com/jobs/14105?icims=1>) | NYC | IT |
 | 3 | MongoDB | [Software Engineer Intern](<https://www.mongodb.com/careers/job/?gh_jid=8209134>) | Palo Alto, CA; Seattle, WA; SF; Austin, TX; NYC | IT |
 | 3 | Intercontinental Exchange | [Software Engineer Intern](<https://careers-ice.icims.com/jobs/14105/job?mobile=true&needsRedirect=false>) | NYC | IT |
-| 3 | Patreon | [Software Engineer Intern](<https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587/application?embed=true>) | SF; NYC | IT |
-| 3 | Patreon | [Software Engineer Intern](<https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c/application?embed=true>) | NYC | IT |
 | 3 | Point72 | [Quantitative Developer Intern](<https://boards.greenhouse.io/point72/jobs/7609197002>) | NYC | IT |
 | 3 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](<https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship>) | NYC | IT |
 | 3 | Point72 | [Software Engineer Intern](<https://boards.greenhouse.io/point72/jobs/8885733002>) | NYC | IT |
