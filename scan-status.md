@@ -1,16 +1,16 @@
 # Latest internship scan
 
-Checked: 2026-12-09T18:47:14.763550+00:00 (UTC)
+Checked: 2026-12-10T08:10:29.318217+00:00 (UTC)
 
 Status: **success**
 
-Current matches: **138** · New: **2** · Alerts delivered: **2** · Pending: **0**
+Current matches: **137** · New: **2** · Alerts delivered: **2** · Pending: **0**
 
 ## Sources
 
-- Simplify: OK (17985 listings)
+- Simplify: OK (18003 listings)
 - Hershey: OK (13 listings)
-- Duolingo: OK (6 listings)
+- Duolingo: OK (5 listings)
 - Viking: OK (0 listings)
 - Datadog: OK (6 listings)
 - Cloudflare: OK (8 listings)
@@ -23,7 +23,7 @@ Current matches: **138** · New: **2** · Alerts delivered: **2** · Pending: **
 - Affirm: OK (16 listings)
 - Point72: OK (24 listings)
 - SeatGeek: OK (1 listings)
-- Zocdoc: OK (0 listings)
+- Zocdoc: OK (1 listings)
 - Yext: OK (0 listings)
 - Dropbox: OK (2 listings)
 - Squarespace: OK (1 listings)
