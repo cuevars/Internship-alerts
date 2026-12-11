@@ -66,6 +66,8 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [Internal Audit Analytics Intern](<https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | Atlantic Health System | [Data Management Intern - Clinical Education](<https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132>) | Morristown, NJ | Data |
+| 3 | Winklevoss Capital | [Software Engineer Intern](<https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true>) | NYC | IT |
 | 3 | Westinghouse Electric Company | [Summer Intern - Reporting &amp; Analytics](<https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors>) | Cranberry Township, PA | Data |
 | 3 | iCapital Network | [AI Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002>) | NYC | IT |
 | 3 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](<https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209>) | Remote in USA; Charlotte, NC | Data |
@@ -80,7 +82,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Podium Automation | [Software Engineer Intern - Summer 2027](<https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true>) | NYC | IT |
 | 3 | Genentech | [Summer Intern - AI for Drug Discovery](<https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1>) | NYC | IT |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
-| 3 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](<https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675>) | NYC | IT |
 | 3 | Atoms | [Software Engineer Intern](<https://job-boards.greenhouse.io/cssmerge/jobs/8963704002>) | Seattle, WA; SF; LA; NYC; Mountain View, CA | IT |
 | 3 | Carpenter Technology | [Business Continuity Data Analyst &amp; Reporting Intern](<https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047>) | Reading, PA | Data |
 | 3 | Lifeway | [Summer Internship - Business Intelligence](<https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false>) | Remote in USA | Data |
@@ -128,11 +129,9 @@ Use scan-status.md for the last check time and source health.
 | 3 | Notion | [Software Engineer Intern - Summer 2027](<https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c/application?embed=true>) | SF; NYC | IT |
 | 3 | DV Trading | [Software Engineer Intern](<https://job-boards.greenhouse.io/dvtrading/jobs/4719119005>) | NYC | IT |
 | 3 | Two Sigma | [AI Research Scientist Intern - 2027 Summer](<https://twosigma.avature.net/careers/JobDetail/14096>) | NYC | IT |
-| 3 | Virtu Financial | [Frontend Developer Internship](<https://job-boards.greenhouse.io/virtu/jobs/8657500002>) | NYC | IT |
 | 3 | PDT Partners | [Software Engineer Intern](<https://job-boards.greenhouse.io/pdtpartners/jobs/8077685>) | NYC | IT |
 | 3 | Quadrillion | [Software Engineering Intern](<https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05/application?embed=true>) | NYC | IT |
 | 3 | Anthelion Capital | [Quant Developer / Quant Research Intern](<https://jobs.ashbyhq.com/anthelioncap/5e2ea37b-2369-474e-b717-c24c60976e96/application?embed=true>) | NYC | IT |
-| 3 | Virtu Financial | [Software Engineer Intern - Software Engineer](<https://job-boards.greenhouse.io/virtu/jobs/8624410002>) | Austin, TX; NYC | IT |
 | 3 | Five Rings Capital | [Software Developer Intern - Software Developer](<https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008>) | NYC | IT |
 | 3 | Hudson River Trading | [Software Engineer Intern - C++ or Python](<https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083>) | Austin, TX; Chicago, IL; NYC | IT |
 | 3 | Tower Research Capital | [Quantitative Developer Intern](<https://www.tower-research.com/open-positions/?gh_jid=8044334>) | Chicago, IL; NYC | IT |
