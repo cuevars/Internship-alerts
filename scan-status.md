@@ -1,14 +1,14 @@
 # Latest internship scan
 
-Checked: 2026-12-14T23:13:56.663190+00:00 (UTC)
+Checked: 2026-12-15T16:57:59.616565+00:00 (UTC)
 
 Status: **success**
 
-Current matches: **137** · New: **2** · Alerts delivered: **2** · Pending: **0**
+Current matches: **141** · New: **8** · Alerts delivered: **8** · Pending: **0**
 
 ## Sources
 
-- Simplify: OK (17978 listings)
+- Simplify: OK (18139 listings)
 - Hershey: OK (12 listings)
 - Duolingo: OK (5 listings)
 - Viking: OK (0 listings)
@@ -19,7 +19,7 @@ Current matches: **137** · New: **2** · Alerts delivered: **2** · Pending: **
 - Zscaler: OK (1 listings)
 - Okta: OK (1 listings)
 - Robinhood: OK (28 listings)
-- Coinbase: OK (27 listings)
+- Coinbase: OK (26 listings)
 - Affirm: OK (18 listings)
 - Point72: OK (25 listings)
 - SeatGeek: OK (0 listings)
