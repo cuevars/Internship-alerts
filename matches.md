@@ -21,6 +21,7 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | Cencora | [IT Software Development Intern](<https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039>) | Conshohocken, PA | IT |
 | 4 | Metropolitan Transportation Authority | [Open Data Engineer Intern](<https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Foot Locker | [Technology Intern - Merchandising](<https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us>) | NYC | IT |
 | 4 | BioMarin | [AI Data Scientist Intern](<https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false>) | Remote in USA | Data |
@@ -87,7 +88,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | PNC Financial Services | [Data, Modeling, and Analytics Intern - Modeling](<https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1>) | Tysons, VA; Pittsburgh, PA; East Brunswick, NJ | Data |
 | 3 | Underwriters Laboratories | [Data Science Intern](<https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1>) | Remote in USA | Data |
 | 3 | Podium Automation | [Software Engineer Intern - Summer 2027](<https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true>) | NYC | IT |
-| 3 | Genentech | [Summer Intern - AI for Drug Discovery](<https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1>) | NYC | IT |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
 | 3 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](<https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675>) | NYC | IT |
 | 3 | Atoms | [Software Engineer Intern](<https://job-boards.greenhouse.io/cssmerge/jobs/8963704002>) | Seattle, WA; SF; LA; NYC; Mountain View, CA | IT |
