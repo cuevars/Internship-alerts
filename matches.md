@@ -21,6 +21,7 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | Metropolitan Transportation Authority | [Open Data Engineer Intern](<https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Foot Locker | [Technology Intern - Merchandising](<https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us>) | NYC | IT |
 | 4 | BioMarin | [AI Data Scientist Intern](<https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false>) | Remote in USA | Data |
 | 4 | Philadelphia Gas Works | [Data Science Intern - Engineering Services](<https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false>) | Philadelphia, PA | Data |
@@ -41,7 +42,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Peraton | [Cyber Research Intern](<https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false>) | West Lafayette, IN; Basking Ridge, Bernards, NJ; Silver Spring, MD; Bedford, NH | Cybersecurity |
 | 4 | Jomboy Media | [Business Intelligence Intern](<https://job-boards.greenhouse.io/jomboymedia/jobs/4478036009>) | NYC | Data |
 | 4 | Tradeweb | [Human Resources Data &amp; Analytics Intern](<https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987>) | NYC | Data |
-| 4 | Highmark Health | [Software Engineer Graduate Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Software-Engineer-enGen-Graduate-Intern_J289845>) | New Mexico; Washington; Kansas; Pennsylvania; North Dakota; Oregon; Delaware; Iowa; California; Washington, DC; Vermont; Wyoming; Connecticut; Texas; Montana; Florida; New Hampshire; Nevada; South Carolina; South Dakota; Georgia; Arizona; Mississippi; Tennessee; Virginia; Arkansas; Minnesota; Colorado; Nebraska; Rhode Island; Utah; Kentucky; West Virginia; NYC; Maryland; Hawaii; Wisconsin; Maine; Massachusetts; North Carolina; Oklahoma; Ohio; New Jersey; Indiana; Louisiana; Alaska; Michigan; Illinois; Alabama; Idaho | IT |
 | 4 | Scale AI | [Machine Learning Research Intern](<https://job-boards.greenhouse.io/scaleai/jobs/4735665005>) | SF; NYC | Data |
 | 4 | Coinbase | [Forward Deployed Engineer Intern - HR Technology](<https://boards.greenhouse.io/embed/job_app?token=8175510>) | NYC | IT |
 | 4 | IMC Trading | [Machine Learning Engineer Intern](<https://job-boards.eu.greenhouse.io/imc/jobs/4962456101>) | NYC | Data |
@@ -66,9 +66,10 @@ Use scan-status.md for the last check time and source health.
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Analytics Engineer Intern](<https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
-| 4 | Coinbase | [Internal Audit Analytics Intern](<https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | Empire State Realty Trust | [AI Intern](<https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply>) | NYC | IT |
 | 3 | Red Bull | [Data Science Intern](<https://jobs.smartrecruiters.com/RedBull/744000167090889>) | Morristown, NJ | Data |
+| 3 | Silna Health | [Applied AI Engineer Intern](<https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true>) | NYC | IT |
 | 3 | Salesforce | [AI Builder Intern](<https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1>) | NYC | IT |
 | 3 | Salesforce | [AI Builder Intern](<https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300>) | NYC | IT |
 | 3 | Snap | [Software Engineer Intern - Summer 2027](<https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI>) | LA; NYC; Bellevue, WA; Sunnyvale, CA | IT |
@@ -101,7 +102,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Molina Healthcare | [Electronic Data Interchange Intern](<https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156>) | Remote in USA | Data |
 | 3 | Highmark Health | [Enterprise Data Governance Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807>) | Pittsburgh, PA | Data |
 | 3 | MongoDB | [Software Engineer Intern](<https://www.mongodb.com/careers/job/?gh_jid=8209134>) | Palo Alto, CA; Seattle, WA; SF; Austin, TX; NYC | IT |
-| 3 | Point72 | [Quantitative Developer Intern](<https://boards.greenhouse.io/point72/jobs/7609197002>) | NYC | IT |
 | 3 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](<https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship>) | NYC | IT |
 | 3 | Point72 | [Software Engineer Intern](<https://boards.greenhouse.io/point72/jobs/8885733002>) | NYC | IT |
 | 3 | Courier Health | [Software Engineer Intern](<https://job-boards.greenhouse.io/courierhealth/jobs/5258913007>) | NYC | IT |
