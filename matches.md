@@ -87,7 +87,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Westinghouse Electric Company | [Summer Intern - Reporting &amp; Analytics](<https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors>) | Cranberry Township, PA | Data |
 | 3 | iCapital Network | [AI Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002>) | NYC | IT |
 | 3 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](<https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209>) | Remote in USA; Charlotte, NC | Data |
-| 3 | GEICO | [TDP Software and AI Intern](<https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024>) | Palo Alto, CA; NYC; Bethesda, MD | IT |
 | 3 | MerQube | [Financial Engineering Intern](<https://job-boards.greenhouse.io/merqube/jobs/4734604006>) | NYC | IT |
 | 3 | Microsoft | [Software Engineer Intern - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114913>) | SF; Redmond, WA; NYC | IT |
 | 3 | PNC Financial Services | [Data, Modeling, and Analytics Intern - Modeling](<https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1>) | Tysons, VA; Pittsburgh, PA; East Brunswick, NJ | Data |
