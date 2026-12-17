@@ -21,6 +21,8 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | Equitable Holdings | [Marketing Insights &amp; Analytics Intern](<https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ>) | NYC | Data |
+| 4 | Apple | [AI/ML Resident - Human Centered Machine Learning](<https://jobs.apple.com/en-us/details/200700397>) | Pittsburgh, PA | Data |
 | 4 | Port Authority NY NJ | [Summer Intern - Data Analytics &amp; Business Intelligence](<https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Port Authority NY NJ | [Summer Intern - Data Analytics &amp; Digital Products](<https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Cencora | [IT Software Development Intern](<https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039>) | Conshohocken, PA | IT |
