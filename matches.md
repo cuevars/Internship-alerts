@@ -70,6 +70,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [Analytics Engineer Intern](<https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | Biogen | [Real World Data Analytics Intern](<https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750>) | Remote in USA | Data |
 | 3 | University of Phoenix | [Data Engineer Intern](<https://uop.avature.net/careers/JobDetail/26122>) | Remote in USA | Data |
 | 3 | Red Bull | [Data Analytics &amp; CRM Intern - Data Analytics &amp; CRM](<https://jobs.smartrecruiters.com/RedBull/744000167524309>) | Harrison, NJ | Data |
 | 3 | Empire State Realty Trust | [AI Intern](<https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply>) | NYC | IT |
