@@ -4,10 +4,8 @@ Use scan-status.md for the last check time and source health.
 
 | Score | Company | Role | Location | Resume |
 |---|---|---|---|---|
-| 7 | CVS Health | [Innovation &amp; Technology Internship - Software Engineering: Data &amp; Intelligence](<https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Undergrad_R1081114>) | NYC | Data |
 | 6 | BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics &amp; Modeling](<https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344>) | NYC | Data |
 | 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
-| 6 | CVS Health | [Innovation &amp; Technology Data Science Intern](<https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067>) | NYC | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
 | 6 | Ernst &amp; Young | [Data and Technology Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Miami, FL; Dallas, TX; Chicago, IL; NYC | Data |
 | 5 | Foot Locker | [Technology Intern - iOS Mobile Engineering](<https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us>) | NYC | IT |
@@ -102,7 +100,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Deeplocal | [Creative Technology Intern](<https://job-boards.greenhouse.io/deeplocal/jobs/8360330>) | Pittsburgh, PA | IT |
 | 3 | Notion | [Software Engineer Intern - iOS](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true>) | NYC | IT |
 | 3 | Notion | [Software Engineer Intern - Frontend](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true>) | NYC | IT |
-| 3 | Molina Healthcare | [Electronic Data Interchange Intern](<https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156>) | Remote in USA | Data |
 | 3 | Highmark Health | [Enterprise Data Governance Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807>) | Pittsburgh, PA | Data |
 | 3 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](<https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship>) | NYC | IT |
 | 3 | Point72 | [Software Engineer Intern](<https://boards.greenhouse.io/point72/jobs/8885733002>) | NYC | IT |
