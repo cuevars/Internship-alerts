@@ -70,6 +70,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [Analytics Engineer Intern](<https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](<https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program>) | NYC | IT |
 | 3 | Biogen | [Real World Data Analytics Intern](<https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750>) | Remote in USA | Data |
 | 3 | Kira Learning | [AI Research Engineer Intern - Summer](<https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true>) | SF; NYC | IT |
 | 3 | University of Phoenix | [Data Engineer Intern](<https://uop.avature.net/careers/JobDetail/26122>) | Remote in USA | Data |
