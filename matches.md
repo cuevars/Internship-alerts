@@ -8,6 +8,7 @@ Use scan-status.md for the last check time and source health.
 | 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
 | 6 | Ernst &amp; Young | [Data and Technology Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Miami, FL; Dallas, TX; Chicago, IL; NYC | Data |
+| 5 | Motional | [Engineer Intern - Infrastructure, Data Foundry](<https://motional.com/open-positions/?gh_jid=8238599003#/8238599003>) | Pittsburgh, PA | Data |
 | 5 | Foot Locker | [Technology Intern - iOS Mobile Engineering](<https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us>) | NYC | IT |
 | 5 | The Clearing House | [Data &amp; AI Intern](<https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251>) | Winston-Salem, NC; NYC | Data |
 | 5 | iCapital Network | [Data Governance Intern - Engineering and Analytics](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002>) | NYC | Data |
@@ -19,6 +20,7 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | Port Authority NY NJ | [Business &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Equitable Holdings | [Marketing Insights &amp; Analytics Intern](<https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ>) | NYC | Data |
 | 4 | Apple | [AI/ML Resident - Human Centered Machine Learning](<https://jobs.apple.com/en-us/details/200700397>) | Pittsburgh, PA | Data |
 | 4 | Port Authority NY NJ | [Summer Intern - Data Analytics &amp; Business Intelligence](<https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false>) | NYC | Data |
@@ -30,7 +32,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Philadelphia Gas Works | [Data Science Intern - Engineering Services](<https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false>) | Philadelphia, PA | Data |
 | 4 | iCapital Network | [Post-Investments Technology Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002>) | NYC | IT |
 | 4 | Seven Research | [Machine Learning Engineer Intern](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | NYC | Data |
-| 4 | Lazard | [Data Governance Intern](<https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894>) | NYC | Data |
 | 4 | Cantor Fitzgerald | [FPGA Technology Intern](<https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628>) | NYC | IT |
 | 4 | iCapital Network | [Pre-Investments Technology Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002>) | NYC | IT |
 | 4 | NVIDIA | [Software Engineer Intern - AI Inference Systems](<https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447>) | Canada; Remote in Canada | IT |
@@ -54,22 +55,22 @@ Use scan-status.md for the last check time and source health.
 | 4 | Hudson River Trading | [Data Scientist Intern](<https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369>) | London, UK; NYC | Data |
 | 4 | New York Mets | [Data Science Intern](<https://sterlingmets.wd5.myworkdayjobs.com/Mets/job/Citi-Field--Queens-New-York/Intern--Data-Science_R1508>) | Queens, NY | Data |
 | 4 | Tradeweb | [Market Data Product Management Intern](<https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301932>) | NYC | Data |
+| 4 | Equipment &amp; Controls | [Data &amp; AI Analytics Intern](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062>) | Lawrence, PA | Data |
 | 4 | Ernst &amp; Young | [Data Engineer Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/nuM1c7MBNjknCC8oSMvZMg?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Chicago, IL; NYC | Data |
 | 4 | Coinbase | [People Analytics Intern](<https://boards.greenhouse.io/embed/job_app?token=8175517>) | NYC | Data |
 | 4 | Schonfeld | [Business Analytics Intern](<https://job-boards.greenhouse.io/schonfeld/jobs/8171703>) | NYC | Data |
 | 4 | Ernst &amp; Young | [Artificial Intelligence Intern - Tax - Tax Technology and Transformation](<https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Dallas, TX; NYC | IT |
 | 4 | Ernst &amp; Young | [Tax Technology and Transformation Products Intern - Tax](<https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Dallas, TX; NYC | IT |
 | 4 | Universal Health Services | [Software Engineer Intern - Data Analytics](<https://jobs.uhsinc.com/jobs/367247?icims=1>) | King of Prussia, PA | Data |
-| 4 | Philips | [Data Engineering Co-op](<https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op-Data-Engineering-Reedsville--PA-July-December-2027_587486>) | Reedsville, PA | Data |
 | 4 | Adobe | [Machine Learning Engineer Intern](<https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519>) | Seattle, WA; SF; Austin, TX; San Jose, CA; NYC; Lehi, UT | Data |
 | 4 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81241>) | Pittsburgh, PA | Data |
 | 4 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81238>) | Jersey City, NJ | Data |
 | 4 | Citadel | [Sector Data Scientist Intern](<https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/>) | NYC | Data |
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
-| 4 | Coinbase | [Analytics Engineer Intern](<https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471>) | Hybrid - New York, NY | Data |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | Insulet | [Product Analytics Intern](<https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171>) | Texas; Florida; Remote in UK; Remote in Mexico; Lisbon, Portugal; Guadalajara, Jalisco, Mexico; Massachusetts; Remote in Spain | Data |
 | 3 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](<https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program>) | NYC | IT |
 | 3 | Biogen | [Real World Data Analytics Intern](<https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750>) | Remote in USA | Data |
 | 3 | Kira Learning | [AI Research Engineer Intern - Summer](<https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true>) | SF; NYC | IT |
