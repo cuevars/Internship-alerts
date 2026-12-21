@@ -79,7 +79,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Red Bull | [Data Science Intern](<https://jobs.smartrecruiters.com/RedBull/744000167090889>) | Morristown, NJ | Data |
 | 3 | Silna Health | [Applied AI Engineer Intern](<https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true>) | NYC | IT |
 | 3 | Salesforce | [AI Builder Intern](<https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1>) | NYC | IT |
-| 3 | Salesforce | [AI Builder Intern](<https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300>) | NYC | IT |
 | 3 | Snap | [Software Engineer Intern - Summer 2027](<https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI>) | LA; NYC; Bellevue, WA; Sunnyvale, CA | IT |
 | 3 | Port Authority NY NJ | [Summer Intern - Data Analysis &amp; Performance Reporting](<https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false>) | Jersey City, NJ | Data |
 | 3 | Genius Sports | [Engineering Intern](<https://boards.greenhouse.io/geniussports/jobs/7988854003>) | NYC | IT |
@@ -115,7 +114,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | DoorDash | [Software Engineer Intern - Summer 2027](<https://job-boards.greenhouse.io/doordashusa/jobs/8171041>) | Seattle, WA; SF; LA; NYC; Sunnyvale, CA | IT |
 | 3 | Intuit | [AI Scientist Intern](<https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536>) | NYC; Mountain View, CA; Atlanta, GA; San Diego, CA | IT |
 | 3 | Figma | [Software Engineer Intern](<https://boards.greenhouse.io/figma/jobs/6143238004>) | SF; NYC | IT |
-| 3 | Robinhood | [Software Engineer Intern - Android - Summer 2027](<https://boards.greenhouse.io/robinhood/jobs/8142961>) | Menlo Park, CA; NYC | IT |
 | 3 | DV Trading | [Software Developer Intern](<https://job-boards.greenhouse.io/dvtrading/jobs/4733138005>) | NYC | IT |
 | 3 | Domino Data Lab | [Software Engineer Intern](<https://app.careerpuck.com/job-board/domino-data-lab/job/7992560?gh_jid=7992560>) | NYC | IT |
 | 3 | Two Sigma | [Software Engineering Intern - Summer 2027](<https://twosigma.avature.net/careers/JobDetail/14016>) | NYC | IT |
@@ -146,4 +144,3 @@ Use scan-status.md for the last check time and source health.
 | 3 | Salesforce | [Software Engineer Intern](<https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771>) | Palo Alto, CA; Seattle, WA; Indianapolis, IN; SF; NYC; Bellevue, WA; Atlanta, GA; Burlington, MA | IT |
 | 3 | Duolingo | [Creative Technology, Thrive Intern](<https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002>) | Pittsburgh, PA | IT |
 | 3 | MongoDB | [2027 - AI and People Transformation Intern, NYC](<https://www.mongodb.com/careers/job/?gh_jid=8462940>) | New York City | IT |
-| 3 | Robinhood | [Software Engineering Intern, Android (Summer 2027)](<https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961>) | Menlo Park, CA; New York, NY | IT |
