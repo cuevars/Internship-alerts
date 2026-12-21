@@ -78,7 +78,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Empire State Realty Trust | [AI Intern](<https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply>) | NYC | IT |
 | 3 | Red Bull | [Data Science Intern](<https://jobs.smartrecruiters.com/RedBull/744000167090889>) | Morristown, NJ | Data |
 | 3 | Silna Health | [Applied AI Engineer Intern](<https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true>) | NYC | IT |
-| 3 | Salesforce | [AI Builder Intern](<https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1>) | NYC | IT |
 | 3 | Snap | [Software Engineer Intern - Summer 2027](<https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI>) | LA; NYC; Bellevue, WA; Sunnyvale, CA | IT |
 | 3 | Port Authority NY NJ | [Summer Intern - Data Analysis &amp; Performance Reporting](<https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false>) | Jersey City, NJ | Data |
 | 3 | Genius Sports | [Engineering Intern](<https://boards.greenhouse.io/geniussports/jobs/7988854003>) | NYC | IT |
