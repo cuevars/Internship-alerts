@@ -41,7 +41,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Duetti | [Data Intern](<https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567/apply>) | NYC | Data |
 | 4 | Octaura | [Data Engineer Intern](<https://job-boards.greenhouse.io/octaura/jobs/4662934007>) | NYC | Data |
 | 4 | ICONIQ Capital | [Data &amp; Analytics Intern](<https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973>) | NYC | Data |
-| 4 | MSA Safety | [Electrical Engineering Technology Intern Co-op](<https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us>) | Cranberry Township, PA | IT |
 | 4 | Addepar | [Data Engineer Intern](<https://job-boards.greenhouse.io/addepar1/jobs/8910327002>) | NYC | Data |
 | 4 | Peraton | [Cyber Research Intern](<https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false>) | West Lafayette, IN; Basking Ridge, Bernards, NJ; Silver Spring, MD; Bedford, NH | Cybersecurity |
 | 4 | Jomboy Media | [Business Intelligence Intern](<https://job-boards.greenhouse.io/jomboymedia/jobs/4478036009>) | NYC | Data |
