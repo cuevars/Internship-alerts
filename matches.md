@@ -72,7 +72,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
 | 3 | Insulet | [Product Analytics Intern](<https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171>) | Texas; Florida; Remote in UK; Remote in Mexico; Lisbon, Portugal; Guadalajara, Jalisco, Mexico; Massachusetts; Remote in Spain | Data |
 | 3 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](<https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program>) | NYC | IT |
-| 3 | Biogen | [Real World Data Analytics Intern](<https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750>) | Remote in USA | Data |
 | 3 | Kira Learning | [AI Research Engineer Intern - Summer](<https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true>) | SF; NYC | IT |
 | 3 | University of Phoenix | [Data Engineer Intern](<https://uop.avature.net/careers/JobDetail/26122>) | Remote in USA | Data |
 | 3 | Red Bull | [Data Analytics &amp; CRM Intern - Data Analytics &amp; CRM](<https://jobs.smartrecruiters.com/RedBull/744000167524309>) | Harrison, NJ | Data |
@@ -80,6 +79,7 @@ Use scan-status.md for the last check time and source health.
 | 3 | Red Bull | [Data Science Intern](<https://jobs.smartrecruiters.com/RedBull/744000167090889>) | Morristown, NJ | Data |
 | 3 | Silna Health | [Applied AI Engineer Intern](<https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true>) | NYC | IT |
 | 3 | Snap | [Software Engineer Intern - Summer 2027](<https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI>) | LA; NYC; Bellevue, WA; Sunnyvale, CA | IT |
+| 3 | Pennon | [Data Analytics Intern](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683>) | Harrisburg, PA | Data |
 | 3 | Port Authority NY NJ | [Summer Intern - Data Analysis &amp; Performance Reporting](<https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false>) | Jersey City, NJ | Data |
 | 3 | Genius Sports | [Engineering Intern](<https://boards.greenhouse.io/geniussports/jobs/7988854003>) | NYC | IT |
 | 3 | BioMarin | [Data Management Science Intern](<https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false>) | Remote in USA | Data |
