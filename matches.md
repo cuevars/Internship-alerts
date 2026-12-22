@@ -69,6 +69,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
 | 4 | Coinbase | [People Analytics Intern](<https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517>) | Hybrid - New York, NY | Data |
+| 3 | PNC Financial Services | [Technology Undergraduate Intern](<https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1>) | Cleveland, OH; Birmingham, AL; Dallas, TX; Pittsburgh, PA; Phoenix, AZ; Denver, CO | IT |
 | 3 | Insulet | [Product Analytics Intern](<https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171>) | Texas; Florida; Remote in UK; Remote in Mexico; Lisbon, Portugal; Guadalajara, Jalisco, Mexico; Massachusetts; Remote in Spain | Data |
 | 3 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](<https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program>) | NYC | IT |
 | 3 | Kira Learning | [AI Research Engineer Intern - Summer](<https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true>) | SF; NYC | IT |
@@ -91,6 +92,7 @@ Use scan-status.md for the last check time and source health.
 | 3 | Underwriters Laboratories | [Data Science Intern](<https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1>) | Remote in USA | Data |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
 | 3 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](<https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675>) | NYC | IT |
+| 3 | Wawa | [Business Insights and Analytics Intern](<https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357>) | Media, PA | Data |
 | 3 | Atoms | [Software Engineer Intern](<https://job-boards.greenhouse.io/cssmerge/jobs/8963704002>) | Seattle, WA; SF; LA; NYC; Mountain View, CA | IT |
 | 3 | Lifeway | [Summer Internship - Business Intelligence](<https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false>) | Remote in USA | Data |
 | 3 | Environmental Defense Fund | [Consumer Energy Analytics Intern](<https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752>) | Remote in USA; St. Petersburg, FL | Data |
