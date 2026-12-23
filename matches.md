@@ -26,7 +26,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Apple | [AI/ML Resident - Human Centered Machine Learning](<https://jobs.apple.com/en-us/details/200700397>) | Pittsburgh, PA | Data |
 | 4 | Port Authority NY NJ | [Summer Intern - Data Analytics &amp; Business Intelligence](<https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Port Authority NY NJ | [Summer Intern - Data Analytics &amp; Digital Products](<https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false>) | NYC | Data |
-| 4 | Cencora | [IT Software Development Intern](<https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039>) | Conshohocken, PA | IT |
 | 4 | Metropolitan Transportation Authority | [Open Data Engineer Intern](<https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Foot Locker | [Technology Intern - Merchandising](<https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us>) | NYC | IT |
 | 4 | BioMarin | [AI Data Scientist Intern](<https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false>) | Remote in USA | Data |
