@@ -1,10 +1,10 @@
 # Latest internship scan
 
-Checked: 2026-12-23T17:49:20.897932+00:00 (UTC)
+Checked: 2026-12-23T22:47:15.594044+00:00 (UTC)
 
 Status: **success**
 
-Current matches: **144** · New: **0** · Alerts delivered: **0** · Pending: **0**
+Current matches: **143** · New: **1** · Alerts delivered: **1** · Pending: **0**
 
 ## Sources
 
@@ -19,7 +19,7 @@ Current matches: **144** · New: **0** · Alerts delivered: **0** · Pending: **
 - Zscaler: OK (1 listings)
 - Okta: OK (1 listings)
 - Robinhood: OK (29 listings)
-- Coinbase: OK (22 listings)
+- Coinbase: OK (19 listings)
 - Affirm: OK (17 listings)
 - Point72: OK (24 listings)
 - SeatGeek: OK (0 listings)
