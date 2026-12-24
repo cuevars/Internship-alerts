@@ -8,6 +8,8 @@ Use scan-status.md for the last check time and source health.
 | 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
 | 6 | Ernst &amp; Young | [Data and Technology Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Miami, FL; Dallas, TX; Chicago, IL; NYC | Data |
+| 5 | OceanX | [Data &amp; AI Intern](<https://job-boards.greenhouse.io/oceanx/jobs/6301295004>) | NYC | Data |
+| 5 | Silna Health | [AI Deployment Analyst Intern](<https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true>) | NYC | Data |
 | 5 | Motional | [Engineer Intern - Infrastructure, Data Foundry](<https://motional.com/open-positions/?gh_jid=8238599003#/8238599003>) | Pittsburgh, PA | Data |
 | 5 | Foot Locker | [Technology Intern - iOS Mobile Engineering](<https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us>) | NYC | IT |
 | 5 | The Clearing House | [Data &amp; AI Intern](<https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251>) | Winston-Salem, NC; NYC | Data |
@@ -19,6 +21,7 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | OceanX | [Ocean Data Applications Intern](<https://job-boards.greenhouse.io/oceanx/jobs/6301906004>) | NYC | Data |
 | 4 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Illinois Tool Works | [Software Development Intern](<https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781>) | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | IT |
 | 4 | Port Authority NY NJ | [Business &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false>) | NYC | Data |
@@ -56,7 +59,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Tradeweb | [Market Data Product Management Intern](<https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301932>) | NYC | Data |
 | 4 | Equipment &amp; Controls | [Data &amp; AI Analytics Intern](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062>) | Lawrence, PA | Data |
 | 4 | Ernst &amp; Young | [Data Engineer Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/nuM1c7MBNjknCC8oSMvZMg?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Chicago, IL; NYC | Data |
-| 4 | Coinbase | [People Analytics Intern](<https://boards.greenhouse.io/embed/job_app?token=8175517>) | NYC | Data |
 | 4 | Schonfeld | [Business Analytics Intern](<https://job-boards.greenhouse.io/schonfeld/jobs/8171703>) | NYC | Data |
 | 4 | Ernst &amp; Young | [Artificial Intelligence Intern - Tax - Tax Technology and Transformation](<https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Dallas, TX; NYC | IT |
 | 4 | Ernst &amp; Young | [Tax Technology and Transformation Products Intern - Tax](<https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Dallas, TX; NYC | IT |
