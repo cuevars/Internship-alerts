@@ -89,7 +89,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Genius Sports | [Engineering Intern](<https://boards.greenhouse.io/geniussports/jobs/7988854003>) | NYC | IT |
 | 3 | BioMarin | [Data Management Science Intern](<https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false>) | Remote in USA | Data |
 | 3 | Winklevoss Capital | [Software Engineer Intern](<https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true>) | NYC | IT |
-| 3 | Westinghouse Electric Company | [Summer Intern - Reporting &amp; Analytics](<https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors>) | Cranberry Township, PA | Data |
 | 3 | iCapital Network | [AI Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002>) | NYC | IT |
 | 3 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](<https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209>) | Remote in USA; Charlotte, NC | Data |
 | 3 | MerQube | [Financial Engineering Intern](<https://job-boards.greenhouse.io/merqube/jobs/4734604006>) | NYC | IT |
