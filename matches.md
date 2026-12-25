@@ -4,6 +4,7 @@ Use scan-status.md for the last check time and source health.
 
 | Score | Company | Role | Location | Resume |
 |---|---|---|---|---|
+| 7 | Siemens | [Infrastructure &amp; Security Software Engineer Intern - Electronic Board Systems](<https://siemens.avature.net/en_US/externaljobs/JobDetail/532871>) | Remote in USA | Cybersecurity |
 | 6 | BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics &amp; Modeling](<https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344>) | NYC | Data |
 | 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
@@ -21,9 +22,11 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | PennEngineering | [AI &amp; Data Intern](<https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406>) | Danboro, PA; United States | Data |
 | 4 | OceanX | [Ocean Data Applications Intern](<https://job-boards.greenhouse.io/oceanx/jobs/6301906004>) | NYC | Data |
 | 4 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Illinois Tool Works | [Software Development Intern](<https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781>) | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | IT |
+| 4 | Takeda | [Deviation Data Analysis and Continuous Improvement Intern](<https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743>) | Brooklyn Park, MN | Data |
 | 4 | Port Authority NY NJ | [Business &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Equitable Holdings | [Marketing Insights &amp; Analytics Intern](<https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ>) | NYC | Data |
 | 4 | Apple | [AI/ML Resident - Human Centered Machine Learning](<https://jobs.apple.com/en-us/details/200700397>) | Pittsburgh, PA | Data |
@@ -70,6 +73,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | IBM | [AI Software Engineer Intern](<https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214>) | San Jose, CA; Durham, NC; NYC; Poughkeepsie, NY | IT |
 | 3 | Public Service Enterprise Group | [IT Intern - EAPS Integration](<https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors>) | Newark, NJ | IT |
 | 3 | CYLNDR Studios | [Junior Developer Intern](<https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153>) | Durham, NC; NYC | IT |
 | 3 | Phoenix Contact | [Business Intelligence Intern](<https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003>) | Harrisburg, PA | Data |
