@@ -73,6 +73,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | Stellantis | [Planning Student Program Intern - Data Analytics](<https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300>) | Auburn Hills, MI; Remote in USA | Data |
 | 3 | IBM | [AI Software Engineer Intern](<https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214>) | San Jose, CA; Durham, NC; NYC; Poughkeepsie, NY | IT |
 | 3 | Public Service Enterprise Group | [IT Intern - EAPS Integration](<https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors>) | Newark, NJ | IT |
 | 3 | CYLNDR Studios | [Junior Developer Intern](<https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153>) | Durham, NC; NYC | IT |
