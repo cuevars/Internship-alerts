@@ -1,10 +1,10 @@
 # Latest internship scan
 
-Checked: 2026-12-27T16:52:52.473454+00:00 (UTC)
+Checked: 2026-12-27T21:20:49.055524+00:00 (UTC)
 
 Status: **success**
 
-Current matches: **159** · New: **2** · Alerts delivered: **2** · Pending: **0**
+Current matches: **159** · New: **0** · Alerts delivered: **0** · Pending: **0**
 
 ## Sources
 
