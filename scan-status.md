@@ -1,14 +1,14 @@
 # Latest internship scan
 
-Checked: 2026-12-27T10:01:01.404766+00:00 (UTC)
+Checked: 2026-12-27T16:52:52.473454+00:00 (UTC)
 
-Status: **failed**
+Status: **success**
 
-Current matches: **158** · New: **1** · Alerts delivered: **0** · Pending: **1**
+Current matches: **159** · New: **2** · Alerts delivered: **2** · Pending: **0**
 
 ## Sources
 
-- Simplify: OK (18892 listings)
+- Simplify: OK (18886 listings)
 - Hershey: OK (12 listings)
 - Duolingo: OK (5 listings)
 - Viking: OK (0 listings)
@@ -27,8 +27,6 @@ Current matches: **158** · New: **1** · Alerts delivered: **0** · Pending: **
 - Yext: OK (1 listings)
 - Dropbox: OK (3 listings)
 - Squarespace: OK (1 listings)
-
-Failure type: HTTPError. Check the Actions run for source status.
 
 A successful scan with zero new matches does not send a phone notification.
 GitHub schedules can be delayed; this timestamp records when a scan actually ran.
