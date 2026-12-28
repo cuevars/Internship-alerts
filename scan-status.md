@@ -1,20 +1,20 @@
 # Latest internship scan
 
-Checked: 2026-12-28T08:46:10.141915+00:00 (UTC)
+Checked: 2026-12-28T19:56:23.995631+00:00 (UTC)
 
 Status: **success**
 
-Current matches: **162** · New: **0** · Alerts delivered: **0** · Pending: **0**
+Current matches: **164** · New: **4** · Alerts delivered: **4** · Pending: **0**
 
 ## Sources
 
-- Simplify: OK (18851 listings)
+- Simplify: OK (18915 listings)
 - Hershey: OK (12 listings)
 - Duolingo: OK (5 listings)
 - Viking: OK (0 listings)
 - Datadog: OK (5 listings)
 - Cloudflare: OK (9 listings)
-- MongoDB: OK (10 listings)
+- MongoDB: OK (9 listings)
 - Axonius: OK (0 listings)
 - Zscaler: OK (1 listings)
 - Okta: OK (1 listings)
@@ -25,7 +25,7 @@ Current matches: **162** · New: **0** · Alerts delivered: **0** · Pending: **
 - SeatGeek: OK (0 listings)
 - Zocdoc: OK (1 listings)
 - Yext: OK (1 listings)
-- Dropbox: OK (3 listings)
+- Dropbox: OK (4 listings)
 - Squarespace: OK (1 listings)
 
 A successful scan with zero new matches does not send a phone notification.

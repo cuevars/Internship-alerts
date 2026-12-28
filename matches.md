@@ -5,6 +5,7 @@ Use scan-status.md for the last check time and source health.
 | Score | Company | Role | Location | Resume |
 |---|---|---|---|---|
 | 7 | Siemens | [Infrastructure &amp; Security Software Engineer Intern - Electronic Board Systems](<https://siemens.avature.net/en_US/externaljobs/JobDetail/532871>) | Remote in USA | Cybersecurity |
+| 6 | Port Authority NY NJ | [Technology &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false>) | NYC | Data |
 | 6 | BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics &amp; Modeling](<https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344>) | NYC | Data |
 | 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
@@ -78,10 +79,13 @@ Use scan-status.md for the last check time and source health.
 | 4 | Adobe | [Machine Learning Engineer Intern](<https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519>) | Seattle, WA; SF; Austin, TX; San Jose, CA; NYC; Lehi, UT | Data |
 | 4 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81241>) | Pittsburgh, PA | Data |
 | 4 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81238>) | Jersey City, NJ | Data |
+| 4 | Blackstone | [Data Science Summer Analyst](<https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862>) | NYC | Data |
 | 4 | Citadel | [Sector Data Scientist Intern](<https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/>) | NYC | Data |
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | TerraForm Power | [Performance Engineering Intern](<https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8>) | NYC | IT |
+| 3 | CareSource | [2027 Summer Internship - IT Encounter modernization and Automation](<https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786>) | Remote in USA | IT |
 | 3 | Beech-Nut Nutrition Company | [Category and Business Analytics Intern - Sales](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1>) | New Jersey; Amsterdam, NY | Data |
 | 3 | CLEAR | [Engineering Intern](<https://job-boards.greenhouse.io/clear/jobs/8501848>) | NYC | IT |
 | 3 | CLEAR | [Conversational AI &amp; Member Experience Intern](<https://job-boards.greenhouse.io/clear/jobs/8507036>) | NYC | IT |
@@ -109,7 +113,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](<https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209>) | Remote in USA; Charlotte, NC | Data |
 | 3 | MerQube | [Financial Engineering Intern](<https://job-boards.greenhouse.io/merqube/jobs/4734604006>) | NYC | IT |
 | 3 | Microsoft | [Software Engineer Intern - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114913>) | SF; Redmond, WA; NYC | IT |
-| 3 | Underwriters Laboratories | [Data Science Intern](<https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1>) | Remote in USA | Data |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
 | 3 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](<https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675>) | NYC | IT |
 | 3 | Wawa | [Business Insights and Analytics Intern](<https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357>) | Media, PA | Data |
@@ -165,4 +168,3 @@ Use scan-status.md for the last check time and source health.
 | 3 | Salesforce | [Software Engineer Intern](<https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1>) | Palo Alto, CA; Seattle, WA; Indianapolis, IN; SF; NYC; Bellevue, WA; Atlanta, GA; Burlington, MA | IT |
 | 3 | Salesforce | [Software Engineer Intern](<https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771>) | Palo Alto, CA; Seattle, WA; Indianapolis, IN; SF; NYC; Bellevue, WA; Atlanta, GA; Burlington, MA | IT |
 | 3 | Duolingo | [Creative Technology, Thrive Intern](<https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002>) | Pittsburgh, PA | IT |
-| 3 | MongoDB | [2027 - AI and People Transformation Intern, NYC](<https://www.mongodb.com/careers/job/?gh_jid=8462940>) | New York City | IT |
