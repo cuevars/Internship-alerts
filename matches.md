@@ -22,6 +22,8 @@ Use scan-status.md for the last check time and source health.
 | 5 | BNY | [Data Science Intern - Engineering](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240>) | NYC | Data |
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
+| 4 | OceanFirst Bank | [Department Intern - Data and Engineering](<https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700>) | Red Bank, NJ | Data |
+| 4 | OceanFirst Bank | [Data and Engineering Intern - Data and Engineering](<https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200>) | Red Bank, NJ | Data |
 | 4 | National Basketball Players Association | [Data &amp; Analytics Intern](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157>) | NYC | Data |
 | 4 | National Basketball Players Association | [Player Operations, Research &amp; Analytics Intern](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12>) | NYC | Data |
 | 4 | PennEngineering | [AI &amp; Data Intern](<https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406>) | Danboro, PA; United States | Data |
@@ -80,6 +82,7 @@ Use scan-status.md for the last check time and source health.
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | Beech-Nut Nutrition Company | [Category and Business Analytics Intern - Sales](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1>) | New Jersey; Amsterdam, NY | Data |
 | 3 | CLEAR | [Engineering Intern](<https://job-boards.greenhouse.io/clear/jobs/8501848>) | NYC | IT |
 | 3 | CLEAR | [Conversational AI &amp; Member Experience Intern](<https://job-boards.greenhouse.io/clear/jobs/8507036>) | NYC | IT |
 | 3 | Stellantis | [Planning Student Program Intern - Data Analytics](<https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300>) | Auburn Hills, MI; Remote in USA | Data |
