@@ -31,7 +31,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | PennEngineering | [AI &amp; Data Intern](<https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406>) | Danboro, PA; United States | Data |
 | 4 | Beli | [Data Science Intern](<https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true>) | NYC | Data |
 | 4 | OceanX | [Ocean Data Applications Intern](<https://job-boards.greenhouse.io/oceanx/jobs/6301906004>) | NYC | Data |
-| 4 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false>) | NYC | Data |
 | 4 | Illinois Tool Works | [Software Development Intern](<https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781>) | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | IT |
 | 4 | Takeda | [Deviation Data Analysis and Continuous Improvement Intern](<https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743>) | Brooklyn Park, MN | Data |
 | 4 | Port Authority NY NJ | [Business &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false>) | NYC | Data |
