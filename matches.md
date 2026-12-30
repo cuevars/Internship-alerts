@@ -24,8 +24,6 @@ Use scan-status.md for the last check time and source health.
 | 5 | Vanguard | [Data Science Intern - Information Technology](<https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766>) | Malvern, PA | Data |
 | 5 | Coinbase | [Security Engineer Intern](<https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869>) | Hybrid - New York, NY | Cybersecurity |
 | 4 | Port Authority NY NJ | [Summer Intern - E-ZPass Customer Service &amp; Data Analytics](<https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false>) | NYC | Data |
-| 4 | OceanFirst Bank | [Department Intern - Data and Engineering](<https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700>) | Red Bank, NJ | Data |
-| 4 | OceanFirst Bank | [Data and Engineering Intern - Data and Engineering](<https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200>) | Red Bank, NJ | Data |
 | 4 | National Basketball Players Association | [Data &amp; Analytics Intern](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157>) | NYC | Data |
 | 4 | National Basketball Players Association | [Player Operations, Research &amp; Analytics Intern](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12>) | NYC | Data |
 | 4 | PennEngineering | [AI &amp; Data Intern](<https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406>) | Danboro, PA; United States | Data |
@@ -85,9 +83,10 @@ Use scan-status.md for the last check time and source health.
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | Loop | [AI Software Engineer Intern](<https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe>) | NYC | IT |
+| 3 | Altis | [Software Engineering Intern](<https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true>) | NYC | IT |
 | 3 | Mobius Logic | [Computational Research &amp; Autonomous Systems Intern](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845>) | Remote in USA | IT |
 | 3 | TerraForm Power | [Performance Engineering Intern](<https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8>) | NYC | IT |
-| 3 | CareSource | [2027 Summer Internship - IT Encounter modernization and Automation](<https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786>) | Remote in USA | IT |
 | 3 | Beech-Nut Nutrition Company | [Category and Business Analytics Intern - Sales](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1>) | New Jersey; Amsterdam, NY | Data |
 | 3 | CLEAR | [Engineering Intern](<https://job-boards.greenhouse.io/clear/jobs/8501848>) | NYC | IT |
 | 3 | CLEAR | [Conversational AI &amp; Member Experience Intern](<https://job-boards.greenhouse.io/clear/jobs/8507036>) | NYC | IT |
@@ -129,6 +128,7 @@ Use scan-status.md for the last check time and source health.
 | 3 | Notion | [Software Engineer Intern - iOS](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true>) | NYC | IT |
 | 3 | Notion | [Software Engineer Intern - Frontend](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true>) | NYC | IT |
 | 3 | Novacore | [Business Analytics Intern](<https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105>) | Conshohocken, PA | Data |
+| 3 | CareSource | [Data Science Intern](<https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306>) | Remote in USA | Data |
 | 3 | Regeneron Pharmaceuticals | [Data Analytics Intern - Dashboards &amp; Business Process Automation](<https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559>) | Armonk, NY; Warren, NJ; Tarrytown, NY | Data |
 | 3 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](<https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship>) | NYC | IT |
 | 3 | Point72 | [Software Engineer Intern](<https://boards.greenhouse.io/point72/jobs/8885733002>) | NYC | IT |
