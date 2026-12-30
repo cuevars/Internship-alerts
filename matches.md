@@ -142,7 +142,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | DoorDash | [Software Engineer Intern - Summer 2027](<https://job-boards.greenhouse.io/doordashusa/jobs/8171041>) | Seattle, WA; SF; LA; NYC; Sunnyvale, CA | IT |
 | 3 | Intuit | [AI Scientist Intern](<https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536>) | NYC; Mountain View, CA; Atlanta, GA; San Diego, CA | IT |
 | 3 | Figma | [Software Engineer Intern](<https://boards.greenhouse.io/figma/jobs/6143238004>) | SF; NYC | IT |
-| 3 | DV Trading | [Software Developer Intern](<https://job-boards.greenhouse.io/dvtrading/jobs/4733138005>) | NYC | IT |
 | 3 | Domino Data Lab | [Software Engineer Intern](<https://app.careerpuck.com/job-board/domino-data-lab/job/7992560?gh_jid=7992560>) | NYC | IT |
 | 3 | Two Sigma | [Software Engineering Intern - Summer 2027](<https://twosigma.avature.net/careers/JobDetail/14016>) | NYC | IT |
 | 3 | Talos | [Software Engineer Intern - RFQ](<https://jobs.ashbyhq.com/Talos-Trading/2c833180-484f-4657-80e3-f822cf1a0285/application?embed=true>) | NYC | IT |
