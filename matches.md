@@ -46,7 +46,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Philadelphia Gas Works | [Data Science Intern - Engineering Services](<https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false>) | Philadelphia, PA | Data |
 | 4 | iCapital Network | [Post-Investments Technology Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002>) | NYC | IT |
 | 4 | Seven Research | [Machine Learning Engineer Intern](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | NYC | Data |
-| 4 | Cantor Fitzgerald | [FPGA Technology Intern](<https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628>) | NYC | IT |
 | 4 | iCapital Network | [Pre-Investments Technology Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002>) | NYC | IT |
 | 4 | NVIDIA | [Software Engineer Intern - AI Inference Systems](<https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447>) | Canada; Remote in Canada | IT |
 | 4 | Barry&#x27;s | [Undergraduate Summer Scholar Intern - Data Analyst](<https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f>) | NYC | Data |
