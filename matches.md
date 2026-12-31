@@ -7,7 +7,6 @@ Use scan-status.md for the last check time and source health.
 | 7 | Siemens | [Infrastructure &amp; Security Software Engineer Intern - Electronic Board Systems](<https://siemens.avature.net/en_US/externaljobs/JobDetail/532871>) | Remote in USA | Cybersecurity |
 | 6 | Port Authority NY NJ | [Technology &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false>) | NYC | Data |
 | 6 | BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics &amp; Modeling](<https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344>) | NYC | Data |
-| 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
 | 6 | Ernst &amp; Young | [Data and Technology Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Miami, FL; Dallas, TX; Chicago, IL; NYC | Data |
 | 5 | Genmab | [US Market Data &amp; Technology Intern](<https://careers.genmab.com/global/en/job/R18523>) | Princeton, NJ | Data |
@@ -102,6 +101,7 @@ Use scan-status.md for the last check time and source health.
 | 3 | Insulet | [Product Analytics Intern](<https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171>) | Texas; Florida; Remote in UK; Remote in Mexico; Lisbon, Portugal; Guadalajara, Jalisco, Mexico; Massachusetts; Remote in Spain | Data |
 | 3 | Biogen | [Real World Data Analytics Intern](<https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750>) | Remote in USA | Data |
 | 3 | Kira Learning | [AI Research Engineer Intern - Summer](<https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true>) | SF; NYC | IT |
+| 3 | University of Phoenix | [Data Engineer Intern](<https://uop.avature.net/careers/JobDetail/26122>) | Remote in USA | Data |
 | 3 | Red Bull | [Data Analytics &amp; CRM Intern - Data Analytics &amp; CRM](<https://jobs.smartrecruiters.com/RedBull/744000167524309>) | Harrison, NJ | Data |
 | 3 | Empire State Realty Trust | [AI Intern](<https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply>) | NYC | IT |
 | 3 | Red Bull | [Data Science Intern](<https://jobs.smartrecruiters.com/RedBull/744000167090889>) | Morristown, NJ | Data |
