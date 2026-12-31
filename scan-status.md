@@ -1,14 +1,14 @@
 # Latest internship scan
 
-Checked: 2026-12-30T21:11:36.971222+00:00 (UTC)
+Checked: 2026-12-31T01:53:09.873052+00:00 (UTC)
 
 Status: **success**
 
-Current matches: **166** · New: **0** · Alerts delivered: **0** · Pending: **0**
+Current matches: **168** · New: **3** · Alerts delivered: **3** · Pending: **0**
 
 ## Sources
 
-- Simplify: OK (19072 listings)
+- Simplify: OK (19063 listings)
 - Hershey: OK (12 listings)
 - Duolingo: OK (5 listings)
 - Viking: OK (0 listings)

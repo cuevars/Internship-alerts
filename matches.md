@@ -10,6 +10,7 @@ Use scan-status.md for the last check time and source health.
 | 6 | Highmark Health | [Enterprise Data Warehouse Systems Engineering Intern](<https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826>) | Pittsburgh, PA | Data |
 | 6 | Macy&#x27;s | [Data Systems Intern - Multiple Teams](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) | NYC | Data |
 | 6 | Ernst &amp; Young | [Data and Technology Intern - Multiple Teams](<https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q>) | Miami, FL; Dallas, TX; Chicago, IL; NYC | Data |
+| 5 | Genmab | [US Market Data &amp; Technology Intern](<https://careers.genmab.com/global/en/job/R18523>) | Princeton, NJ | Data |
 | 5 | OceanX | [Data &amp; AI Intern](<https://job-boards.greenhouse.io/oceanx/jobs/6301295004>) | NYC | Data |
 | 5 | Silna Health | [AI Deployment Analyst Intern](<https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true>) | NYC | Data |
 | 5 | Motional | [Engineer Intern - Infrastructure, Data Foundry](<https://motional.com/open-positions/?gh_jid=8238599003#/8238599003>) | Pittsburgh, PA | Data |
@@ -83,6 +84,8 @@ Use scan-status.md for the last check time and source health.
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | Genmab | [Data Engineer and Analyst Intern - Databricks](<https://careers.genmab.com/global/en/job/R18979>) | Princeton, NJ | Data |
+| 3 | Genmab | [Clinical Biomarker Data Analytics Intern](<https://careers.genmab.com/global/en/job/R19035>) | Princeton, NJ | Data |
 | 3 | Loop | [AI Software Engineer Intern](<https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe>) | NYC | IT |
 | 3 | Altis | [Software Engineering Intern](<https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true>) | NYC | IT |
 | 3 | Mobius Logic | [Computational Research &amp; Autonomous Systems Intern](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845>) | Remote in USA | IT |
@@ -128,7 +131,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | Notion | [Software Engineer Intern - iOS](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true>) | NYC | IT |
 | 3 | Notion | [Software Engineer Intern - Frontend](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true>) | NYC | IT |
 | 3 | Novacore | [Business Analytics Intern](<https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105>) | Conshohocken, PA | Data |
-| 3 | CareSource | [Data Science Intern](<https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306>) | Remote in USA | Data |
 | 3 | Regeneron Pharmaceuticals | [Data Analytics Intern - Dashboards &amp; Business Process Automation](<https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559>) | Armonk, NY; Warren, NJ; Tarrytown, NY | Data |
 | 3 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](<https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship>) | NYC | IT |
 | 3 | Point72 | [Software Engineer Intern](<https://boards.greenhouse.io/point72/jobs/8885733002>) | NYC | IT |
