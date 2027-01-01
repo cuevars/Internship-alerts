@@ -32,7 +32,6 @@ Use scan-status.md for the last check time and source health.
 | 4 | Illinois Tool Works | [Software Development Intern](<https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781>) | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | IT |
 | 4 | Takeda | [Deviation Data Analysis and Continuous Improvement Intern](<https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743>) | Brooklyn Park, MN | Data |
 | 4 | Port Authority NY NJ | [Business &amp; Data Analytics Intern](<https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false>) | NYC | Data |
-| 4 | Publishers Circulation Fulfillment | [IT Intern - Software Development](<https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470>) | Remote in USA | IT |
 | 4 | Take Two | [Analytics Intern](<https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689>) | NYC | Data |
 | 4 | Take Two | [Data Intelligence Analyst Intern](<https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569>) | NYC | Data |
 | 4 | Equitable Holdings | [Marketing Insights &amp; Analytics Intern](<https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ>) | NYC | Data |
@@ -82,6 +81,8 @@ Use scan-status.md for the last check time and source health.
 | 4 | American Express | [Product Management Intern - Global Merchant &amp; Network Services](<https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012152>) | NYC | IT |
 | 4 | Marshall Wace | [Technology Intern](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002>) | NYC | IT |
 | 4 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](<https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510>) | Hybrid - New York, NY | IT |
+| 3 | ASTM International | [Additive Manufacturing Materials Data Intern](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42>) | West Conshohocken, PA; United States | Data |
+| 3 | ASTM International | [Additive Manufacturing Data Analyst Intern](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92>) | West Conshohocken, PA; United States | Data |
 | 3 | Genmab | [Data Engineer and Analyst Intern - Databricks](<https://careers.genmab.com/global/en/job/R18979>) | Princeton, NJ | Data |
 | 3 | Genmab | [Clinical Biomarker Data Analytics Intern](<https://careers.genmab.com/global/en/job/R19035>) | Princeton, NJ | Data |
 | 3 | Loop | [AI Software Engineer Intern](<https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe>) | NYC | IT |
@@ -116,7 +117,6 @@ Use scan-status.md for the last check time and source health.
 | 3 | iCapital Network | [AI Intern](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002>) | NYC | IT |
 | 3 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](<https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209>) | Remote in USA; Charlotte, NC | Data |
 | 3 | MerQube | [Financial Engineering Intern](<https://job-boards.greenhouse.io/merqube/jobs/4734604006>) | NYC | IT |
-| 3 | Microsoft | [Software Engineer Intern - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114913>) | SF; Redmond, WA; NYC | IT |
 | 3 | Simons Foundation | [Software Engineer Intern](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) | NYC | IT |
 | 3 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](<https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675>) | NYC | IT |
 | 3 | Wawa | [Business Insights and Analytics Intern](<https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357>) | Media, PA | Data |
